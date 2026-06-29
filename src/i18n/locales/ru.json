@@ -121,7 +121,8 @@
     "plugin_store": "Магазин плагинов",
     "config_management": "Панель конфигурации",
     "logs": "Просмотр логов",
-    "system_info": "Информация системы"
+    "system_info": "Информация системы",
+    "opencode": "Управление OpenCode"
   },
   "nav_groups": {
     "operate": "Работа",
@@ -140,7 +141,8 @@
     "plugin_store": "Поиск и установка плагинов",
     "logs": "Трассировка запросов",
     "config_management": "Базовая конфигурация шлюза",
-    "system_info": "Состояние и диагностика"
+    "system_info": "Состояние и диагностика",
+    "opencode": "Настройка оркестратора и интеграции"
   },
   "dashboard": {
     "title": "Панель управления",
@@ -1655,5 +1657,14 @@
     "modelCatalog": {
       "notLoaded": "Не загружено"
     }
+  },
+  "opencode": {
+    "title": "Управление OpenCode",
+    "subtitle": "Конфигурация оркестрации и сторонние интеграции",
+    "tabs": {
+      "generate": "Генерация",
+      "integrate": "Интеграция"
+    },
+    "orchestration_settings": "Настройки оркестрации"
   }
 }

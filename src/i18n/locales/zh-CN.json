@@ -121,7 +121,8 @@
     "plugin_store": "插件商店",
     "config_management": "配置面板",
     "logs": "日志查看",
-    "system_info": "中心信息"
+    "system_info": "中心信息",
+    "opencode": "OpenCode 管理"
   },
   "nav_groups": {
     "operate": "运行",
@@ -141,7 +142,8 @@
     "plugin_store": "发现并安装插件",
     "logs": "请求追踪与排查",
     "config_management": "网关基础配置",
-    "system_info": "运行与诊断信息"
+    "system_info": "运行与诊断信息",
+    "opencode": "编排配置与第三方集成"
   },
   "dashboard": {
     "title": "仪表盘",
@@ -1677,5 +1679,14 @@
     "modelCatalog": {
       "notLoaded": "未加载"
     }
+  },
+  "opencode": {
+    "title": "OpenCode 管理",
+    "subtitle": "编排配置与第三方集成",
+    "tabs": {
+      "generate": "生成",
+      "integrate": "集成"
+    },
+    "orchestration_settings": "编排设置"
   }
 }
