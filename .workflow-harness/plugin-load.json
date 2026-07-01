@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "name": "autopilot",
+  "loadedAt": "2026-06-29T14:20:15.091Z",
+  "commands": [
+    "workflow-open",
+    "workflow-attach",
+    "workflow-status",
+    "workflow-answer",
+    "workflow-approve",
+    "workflow-resume",
+    "workflow-resync",
+    "workflow-back"
+  ]
+}

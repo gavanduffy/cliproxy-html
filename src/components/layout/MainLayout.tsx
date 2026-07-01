@@ -58,6 +58,7 @@ const sidebarIcons: Record<string, ReactNode> = {
   plugins: <IconSidebarPlugins size={18} />,
   pluginStore: <IconSidebarStore size={18} />,
   config: <IconSidebarConfig size={18} />,
+  opencode: <IconSidebarConfig size={18} />,
   logs: <IconSidebarLogs size={18} />,
   system: <IconSidebarSystem size={18} />,
 };
@@ -532,6 +533,12 @@ export function MainLayout() {
           labelKey: 'nav.dashboard',
           metaKey: 'nav_meta.dashboard',
           icon: sidebarIcons.dashboard,
+        },
+        {
+          path: '/opencode',
+          labelKey: 'nav.opencode',
+          metaKey: 'nav_meta.opencode',
+          icon: sidebarIcons.opencode,
         },
         ...(!isApiKeyFunConfigured ? [quickStartNavItem] : []),
       ],
